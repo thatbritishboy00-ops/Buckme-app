@@ -1,0 +1,2 @@
+BuckMe fan simulator. All balances are fictional.
+To install on Android, publish the contents of this folder to an HTTPS static website (e.g. GitHub Pages). Open its URL in Chrome, then menu > Install app or Add to Home screen. After the first successful online load the service worker caches the app for offline use. The standalone HTML also works in a browser without hosting, but local file storage support varies and it cannot be installed as a PWA from a file URL. No external dependencies or accounts are required by the app itself.
